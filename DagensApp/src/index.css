@@ -1,13 +1,63 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root {
+  color-scheme: dark;
+  --page: #131313;
+  --paper: #212121;
+  --hover: #292929;
+  --ink: #f2f2f2;
+  --sub: #b1b1b1;
+  --hint: #949494;
+  --line: #303030;
+  --field: #404040;
+  --focused: #aaa;
+  --good: #87cfaa;
+  --bad: #ff9696;
+  color: var(--ink);
+  background: var(--page);
+  font: 14px/1.5 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+  letter-spacing: -.012em;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+}
 
-:root { font-family: Manrope, Arial, sans-serif; color: #17251e; background: #f5f2ea; font-synthesis: none; text-rendering: optimizeLegibility; transition: background .25s ease, color .25s ease; }
-:root[data-theme='dark'] { color: #edf4ee; background: #111713; }
-:root[data-theme='dark'][data-result='under-budget'] { background: #210f14; }
-:root[data-theme='dark'][data-screen='login'] { background: #111713; }
-:root[data-screen='login'],
-:root[data-theme='dark'][data-screen='login'],
-:root[data-theme='dark'][data-result='under-budget'][data-screen='login'] { background: #f5f2ea; color: #17251e; }
+:root[data-theme="light"] {
+  color-scheme: light;
+  --page: #fff;
+  --paper: #f3f3f3;
+  --hover: #ededed;
+  --ink: #1b1b1b;
+  --sub: #606060;
+  --hint: #686868;
+  --line: #e2e2e2;
+  --field: #ccc;
+  --focused: #717171;
+  --good: #14734a;
+  --bad: #ae2828;
+}
+
 * { box-sizing: border-box; }
-body { margin: 0; min-width: 320px; }
-button, input, textarea { font: inherit; }
-button { cursor: pointer; }
+body, h1, h2, p { margin: 0; }
+h1, h2 { line-height: 1.25; letter-spacing: -.035em; font-weight: 600; }
+h1 { font-size: 25px; }
+h2, summary { font-size: 15px; font-weight: 600; letter-spacing: -.015em; line-height: 1.35; }
+small, em { font-size: 13px; color: var(--sub); font-weight: 400; font-style: normal; }
+svg { flex: none; }
+button, input, textarea { font: inherit; letter-spacing: inherit; color: inherit; }
+button, summary { cursor: pointer; }
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 34px;
+  padding: 0 12px;
+  background: transparent;
+  border: 0;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background-color 120ms, color 120ms;
+}
+button:hover:not(:disabled) { background: var(--hover); color: var(--ink); }
+button:disabled { opacity: .6; cursor: default; }
+:focus-visible { outline: 2px solid var(--focused); outline-offset: 3px; }
+::placeholder { color: var(--hint); opacity: 1; }
