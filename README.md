@@ -1,5 +1,7 @@
 # Dagens tall
 
+**Developed by:** [Felix Johannessen](https://felixjohannessen.no), Computer Science student at the University of Bergen.
+
 Dagens tall turns a store's daily results into an editable, Microsoft Teams-ready report in Norwegian Bokmål. A guided form collects daily results, the top three sellers, optional shoutouts, and ASO (After Sales Operations) and NPS context. Users choose the result mood, customer traffic, and how enthusiastic the writing should be (the “glaze” level).
 
 **Actual budget figures, earnings, and employee names entered in dedicated fields stay in the user's browser.** Gemini generates a template with placeholders; the browser inserts the sensitive values afterwards. Users review and copy the completed report locally before sharing it.
